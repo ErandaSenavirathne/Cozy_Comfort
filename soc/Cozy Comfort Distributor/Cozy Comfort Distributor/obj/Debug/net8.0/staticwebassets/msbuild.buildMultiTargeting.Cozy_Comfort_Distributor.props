@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Cozy_Comfort_Distributor.props" />
+</Project>

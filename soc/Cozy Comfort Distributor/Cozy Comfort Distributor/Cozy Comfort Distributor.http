@@ -1,0 +1,7 @@
+@Cozy_Comfort_Distributor_HostAddress = http://localhost:7284
+
+GET {{Cozy_Comfort_Distributor_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+//5084

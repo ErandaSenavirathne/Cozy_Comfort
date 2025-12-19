@@ -1,0 +1,282 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\cozy comfort distributor.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\cozy comfort distributor.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\migrations\\distributordbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\migrations\\distributordbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\data\\distributordbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\data\\distributordbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\cozy_comfort_distributor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\cozy_comfort_distributor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\migrations\\20250626175855_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\migrations\\20250626175855_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\dtos\\distributororderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\dtos\\distributororderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\dtos\\createdistributororderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\dtos\\createdistributororderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\controllers\\distributororderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\controllers\\distributororderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\controllers\\distributorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\controllers\\distributorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\models\\distributororderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\models\\distributororderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\models\\distributororder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\models\\distributororder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|c:\\users\\nirod\\source\\repos\\soc\\cozy comfort distributor\\cozy comfort distributor\\models\\distributor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20747587-1DFF-4D19-8CB7-4DA92B1F952F}|Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj|solutionrelative:cozy comfort distributor\\models\\distributor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cozy Comfort Distributor.http",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Cozy Comfort Distributor.http",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\Cozy Comfort Distributor.http",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Cozy Comfort Distributor.http",
+              "RelativeToolTip": "Cozy Comfort Distributor\\Cozy Comfort Distributor.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-06-26T17:49:24.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Program.cs",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\Program.cs",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Program.cs",
+              "RelativeToolTip": "Cozy Comfort Distributor\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T10:38:28.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\appsettings.json",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\appsettings.json",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\appsettings.json",
+              "RelativeToolTip": "Cozy Comfort Distributor\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-12T10:15:49.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DistributorDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Migrations\\DistributorDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\Migrations\\DistributorDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Migrations\\DistributorDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Cozy Comfort Distributor\\Migrations\\DistributorDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T07:16:36.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Cozy Comfort Distributor\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-26T18:34:31.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DistributorDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Data\\DistributorDbContext.cs",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\Data\\DistributorDbContext.cs",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Data\\DistributorDbContext.cs",
+              "RelativeToolTip": "Cozy Comfort Distributor\\Data\\DistributorDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T10:11:12.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cozy_Comfort_Distributor.csproj",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj",
+              "RelativeToolTip": "Cozy Comfort Distributor\\Cozy_Comfort_Distributor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-26T05:09:50.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250626175855_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Migrations\\20250626175855_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\Migrations\\20250626175855_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Migrations\\20250626175855_InitialCreate.cs",
+              "RelativeToolTip": "Cozy Comfort Distributor\\Migrations\\20250626175855_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T17:58:55.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DistributorOrderItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Dtos\\DistributorOrderItemDto.cs",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\Dtos\\DistributorOrderItemDto.cs",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Dtos\\DistributorOrderItemDto.cs",
+              "RelativeToolTip": "Cozy Comfort Distributor\\Dtos\\DistributorOrderItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T17:20:07.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateDistributorOrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Dtos\\CreateDistributorOrderDto.cs",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\Dtos\\CreateDistributorOrderDto.cs",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Dtos\\CreateDistributorOrderDto.cs",
+              "RelativeToolTip": "Cozy Comfort Distributor\\Dtos\\CreateDistributorOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T17:31:17.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DistributorOrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Controllers\\DistributorOrdersController.cs",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\Controllers\\DistributorOrdersController.cs",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Controllers\\DistributorOrdersController.cs",
+              "RelativeToolTip": "Cozy Comfort Distributor\\Controllers\\DistributorOrdersController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwC0AAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T07:26:28.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DistributorsController.cs",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Controllers\\DistributorsController.cs",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\Controllers\\DistributorsController.cs",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Controllers\\DistributorsController.cs",
+              "RelativeToolTip": "Cozy Comfort Distributor\\Controllers\\DistributorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T17:31:02.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DistributorOrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Models\\DistributorOrderItem.cs",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\Models\\DistributorOrderItem.cs",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Models\\DistributorOrderItem.cs",
+              "RelativeToolTip": "Cozy Comfort Distributor\\Models\\DistributorOrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABBwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T10:04:48.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DistributorOrder.cs",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Models\\DistributorOrder.cs",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\Models\\DistributorOrder.cs",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Models\\DistributorOrder.cs",
+              "RelativeToolTip": "Cozy Comfort Distributor\\Models\\DistributorOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T10:03:48.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Distributor.cs",
+              "DocumentMoniker": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Models\\Distributor.cs",
+              "RelativeDocumentMoniker": "Cozy Comfort Distributor\\Models\\Distributor.cs",
+              "ToolTip": "C:\\Users\\nirod\\source\\repos\\soc\\Cozy Comfort Distributor\\Cozy Comfort Distributor\\Models\\Distributor.cs",
+              "RelativeToolTip": "Cozy Comfort Distributor\\Models\\Distributor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T10:03:15.482Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
